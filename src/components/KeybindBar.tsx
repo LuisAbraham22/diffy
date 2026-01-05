@@ -33,8 +33,6 @@ export const KeybindBar = memo(function KeybindBar({ focusPane }: KeybindBarProp
           <>
             <span fg={theme.secondary}>e</span>
             <span fg={theme.textMuted}> explain  </span>
-            <span fg={theme.secondary}>c</span>
-            <span fg={theme.textMuted}> chat  </span>
           </>
         )}
         <span fg={theme.secondary}>space</span>

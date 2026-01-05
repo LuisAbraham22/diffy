@@ -5,6 +5,7 @@ import { ErrorBoundary } from "./components/ErrorBoundary";
 import { ScopeScreen } from "./components/ScopeScreen";
 import { ReviewScreen } from "./components/ReviewScreen";
 import { ThemeProvider } from "./theme";
+import { LLMProvider } from "./llm/context";
 import { loadSession } from "./data/loadSession";
 import type { ScopeType, Session, Scope } from "./types";
 
@@ -36,12 +37,14 @@ function App() {
 
   return (
     <ThemeProvider initialTheme="vesper">
-      {currentScreen === "scope" && (
-        <ScopeScreen onSelect={handleScopeSelect} />
-      )}
-      {currentScreen === "review" && session && (
-        <ReviewScreen session={session} onQuit={handleQuit} />
-      )}
+      <LLMProvider>
+        {currentScreen === "scope" && (
+          <ScopeScreen onSelect={handleScopeSelect} />
+        )}
+        {currentScreen === "review" && session && (
+          <ReviewScreen session={session} onQuit={handleQuit} />
+        )}
+      </LLMProvider>
     </ThemeProvider>
   );
 }

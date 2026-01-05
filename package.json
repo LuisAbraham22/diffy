@@ -13,8 +13,10 @@
     "typescript": "^5"
   },
   "dependencies": {
+    "@ai-sdk/anthropic": "^3.0.2",
     "@opentui/core": "^0.1.67",
     "@opentui/react": "^0.1.67",
+    "ai": "^6.0.6",
     "parse-diff": "^0.11.1",
     "react": "^19.2.3"
   }

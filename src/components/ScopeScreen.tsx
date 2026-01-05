@@ -4,10 +4,9 @@ import type { ScopeType } from "../types";
 
 const SCOPE_OPTIONS: SelectOption[] = [
   { name: "Branch diff", description: "origin/main..HEAD", value: "branch" },
-  { name: "Single commit", description: "HEAD", value: "commit" },
-  { name: "Range", description: "HEAD~5..HEAD", value: "range" },
-  { name: "Staged changes", description: "--cached", value: "staged" },
-  { name: "Working tree", description: "HEAD", value: "working" },
+  { name: "Working tree", description: "unstaged changes", value: "working" },
+  { name: "Staged changes", description: "staged (uncommitted)", value: "staged" },
+  { name: "Single commit", description: "HEAD (committed changes)", value: "commit" },
 ];
 
 interface ScopeScreenProps {
